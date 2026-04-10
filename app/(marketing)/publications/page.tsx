@@ -3,6 +3,7 @@ import { Section, SectionIntro } from "@/components/layout/Section";
 import pubs from "@/data/publications.json";
 import ScholarImpactCard from "@/components/charts/ScholarImpactCard";
 import { ExternalLink } from "lucide-react";
+import PublicationsList from "@/components/ui/PublicationsList";
 
 export const metadata: Metadata = {
   title: "Publications",
@@ -29,29 +30,7 @@ export default function PublicationsPage() {
         </a>
         <ScholarImpactCard title="Google Scholar Impact" lead="Citations, h-index and i10-index with yearly trend." />
       </div>
-      <div className="grid gap-4">
-        {pubs.map((p: any, i: number) => (
-          <a
-            key={i}
-            href={p.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="glass rounded-xl p-5 border border-cyan-900/20 transition-transform duration-200 transform-gpu hover:-translate-y-1 hover:shadow-lg hover:shadow-cyan-500/20 block"
-            data-external-context="publications-card"
-            data-publication-title={p.title}
-            data-publication-url={p.url}
-          >
-            <div className="flex items-center justify-between gap-3">
-              <h3 className="font-medium">{p.title}</h3>
-              <span className="text-xs text-text-1">{p.year}</span>
-            </div>
-            {p.authors && (
-              <p className="text-sm text-text-1 mt-1">{(p.authors as string[]).join(", ")}</p>
-            )}
-            <div className="text-xs mt-2">{p.venue || "Venue"}</div>
-          </a>
-        ))}
-      </div>
+      <PublicationsList pubs={pubs} />
     </Section>
   );
 }

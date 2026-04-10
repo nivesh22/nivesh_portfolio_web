@@ -4,21 +4,12 @@ import * as echarts from "echarts";
 import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
 
+import impactData from "@/data/scholar-impact.json";
+
 type Metric = { label: string; value: number };
 
-const METRICS: Metric[] = [
-  { label: "Citations", value: 74 },
-  { label: "h-index", value: 5 },
-  { label: "i10-index", value: 2 },
-];
-
-const YEARLY = [
-  { year: 2021, citations: 10 },
-  { year: 2022, citations: 18 },
-  { year: 2023, citations: 12 },
-  { year: 2024, citations: 18 },
-  { year: 2025, citations: 10 },
-];
+const METRICS: Metric[] = impactData.metrics;
+const YEARLY = impactData.yearly;
 
 function useCountUp(target: number, durationMs = 900) {
   const [val, setVal] = useState(0);

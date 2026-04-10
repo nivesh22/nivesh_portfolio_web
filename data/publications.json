@@ -1,44 +1,162 @@
 [
   {
+    "title": "Surgical Stapler Comparison in Bariatric Surgery",
+    "long_title": "Comparative effectiveness assessment of two powered surgical stapling platforms in laparoscopic sleeve gastrectomy: a retrospective matched study",
+    "journal": "Medical Devices: Evidence and Research, 195-204, 2020",
+    "venue": "Medical Devices: Evidence and Research, 195-204, 2020",
+    "year": 2020,
+    "url": "https://www.tandfonline.com/doi/abs/10.2147/MDER.S256237"
+  },
+  {
+    "title": "Skin Closure Methods in Spinal Fusion Surgery",
+    "long_title": "Economic and clinical outcomes of spinal fusion surgeries with skin closure through skin staples plus waterproof wound dressings versus 2-octyl cyanoacrylate plus polymer mesh tape",
+    "journal": "The Spine Journal 21 (1), 45-54, 2021",
+    "venue": "The Spine Journal 21 (1), 45-54, 2021",
+    "year": 2021,
+    "url": "https://www.sciencedirect.com/science/article/pii/S1529943020310755"
+  },
+  {
+    "title": "Changing COVID-19 Treatment Patterns in 2020",
+    "long_title": "Evolving treatment patterns for hospitalized COVID-19 patients in the United States in April 2020–July 2020",
+    "journal": "International journal of general medicine, 267-271, 2021",
+    "venue": "International journal of general medicine, 267-271, 2021",
+    "year": 2021,
+    "url": "https://www.tandfonline.com/doi/abs/10.2147/IJGM.S290118"
+  },
+  {
     "title": "Surgical Site Infection After Cesarean Delivery",
-    "journal": "American Journal of Obstetrics & Gynecology Global Reports",
-    "venue": "American Journal of Obstetrics & Gynecology Global Reports",
+    "long_title": "Surgical site infection following cesarean delivery incidence, risk factors, and association with incremental healthcare use",
+    "journal": "AJOG global reports 3 (1), 100144, 2022",
+    "venue": "AJOG global reports 3 (1), 100144, 2022",
     "year": 2022,
     "url": "https://doi.org/10.1016/j.xagr.2022.100144"
   },
   {
     "title": "Wound Closure Methods in Cardiac Surgery",
-    "journal": "Journal of Cardiothoracic Surgery",
-    "venue": "Journal of Cardiothoracic Surgery",
+    "long_title": "Clinical and economic outcomes after sternotomy for cardiac surgery with skin closure through 2-octyl cyanoacrylate plus polymer mesh tape versus absorbable sutures plus…",
+    "journal": "Journal of Cardiothoracic Surgery 17 (1), 212, 2022",
+    "venue": "Journal of Cardiothoracic Surgery 17 (1), 212, 2022",
     "year": 2022,
-    "url": "https://doi.org/10.1186/s13019-022-01956-x"
+    "url": "https://link.springer.com/article/10.1186/s13019-022-01956-x"
+  },
+  {
+    "title": "COVID-19 Inpatient Resource Utilization",
+    "long_title": "PIN17 healthcare resource utilization and cost in patients with inpatient mortality due to COVID-19 infection",
+    "journal": "Value in Health 23, S546, 2020",
+    "venue": "Value in Health 23, S546, 2020",
+    "year": 2020,
+    "url": "https://www.valueinhealthjournal.com/article/S1098-3015%2820%2933114-4/fulltext"
+  },
+  {
+    "title": "COVID-19 Government Measures Effectiveness",
+    "long_title": "Co3 effectiveness of government measures to reduce COVID-19 mortality across 5 different countries",
+    "journal": "Value in Health 23, S400, 2020",
+    "venue": "Value in Health 23, S400, 2020",
+    "year": 2020,
+    "url": "https://www.valueinhealthjournal.com/article/S1098-3015%2820%2932274-9/fulltext"
+  },
+  {
+    "title": "Impact of Government Measures on COVID-19 Incidence",
+    "long_title": "IN3 Impact of Government Measures on COVID-19 Incidence of Reported New Cases: An Analysis of 9 Countries",
+    "journal": "Value in Health 23, S403, 2020",
+    "venue": "Value in Health 23, S403, 2020",
+    "year": 2020,
+    "url": "https://www.valueinhealthjournal.com/article/S1098-3015%2820%2932294-4/fulltext"
   },
   {
     "title": "COVID-19 Mortality and Hospital Stay Trends",
-    "journal": "Infection Control & Hospital Epidemiology",
-    "venue": "Infection Control & Hospital Epidemiology",
+    "long_title": "Monthly trend in mortality and length of stay among coronavirus disease 2019 (COVID-19) patients: Analysis of a nationwide multihospital US database",
+    "journal": "Infection Control & Hospital Epidemiology 42 (9), 1132-1135, 2021",
+    "venue": "Infection Control & Hospital Epidemiology 42 (9), 1132-1135, 2021",
     "year": 2021,
-    "url": "https://doi.org/10.1017/ice.2021.110"
+    "url": "https://www.cambridge.org/core/journals/infection-control-and-hospital-epidemiology/article/monthly-trend-in-mortality-and-length-of-stay-among-coronavirus-disease-2019-covid19-patients-analysis-of-a-nationwide-multihospital-us-database/F859D132EE3F5A20546C8F61162F37C6"
   },
   {
-    "title": "Changing COVID-19 Treatment Patterns in 2020",
-    "journal": "International Journal of General Medicine",
-    "venue": "International Journal of General Medicine",
-    "year": 2021,
-    "url": "https://doi.org/10.2147/IJGM.S290118"
-  },
-  {
-    "title": "Skin Closure Methods in Spinal Fusion Surgery",
-    "journal": "The Spine Journal",
-    "venue": "The Spine Journal",
-    "year": 2021,
-    "url": "https://doi.org/10.1016/j.spinee.2020.08.017"
-  },
-  {
-    "title": "Surgical Stapler Comparison in Bariatric Surgery",
-    "journal": "Medical Devices: Evidence and Research",
-    "venue": "Medical Devices: Evidence and Research",
+    "title": "Early Identification of COVID-19 Patients",
+    "long_title": "PIN117 identification of patients with COVID-19 infection prior to the new COVID-19 diagnostic code-a premier database analysis",
+    "journal": "Value in Health 23, S563, 2020",
+    "venue": "Value in Health 23, S563, 2020",
     "year": 2020,
-    "url": "https://doi.org/10.2147/MDER.S256237"
+    "url": "https://www.valueinhealthjournal.com/article/S1098-3015%2820%2933214-9/abstract"
+  },
+  {
+    "title": "Risk Factors for COVID-19 Survival and Mortality",
+    "long_title": "PIN108 Using the Apriori Algorithm to Identify Risk Factors Associated with Survival and Mortality Among COVID-19 Patients",
+    "journal": "Value in Health 23, S561, 2020",
+    "venue": "Value in Health 23, S561, 2020",
+    "year": 2020,
+    "url": "https://www.valueinhealthjournal.com/article/S1098-3015%2820%2933205-8/fulltext"
+  },
+  {
+    "title": "Surgical Mortality: Pre-Versus Peri-COVID",
+    "long_title": "PMU3 Mortality from General Surgical Procedures: A Comparison of the Pre-Versus Peri-COVID Era",
+    "journal": "Value in Health 23, S604, 2020",
+    "venue": "Value in Health 23, S604, 2020",
+    "year": 2020,
+    "url": "https://www.valueinhealthjournal.com/article/S1098-3015%2820%2933471-9/fulltext"
+  },
+  {
+    "title": "Population and Mobility Impact on SARS-CoV-2 Mortality",
+    "long_title": "PIN115 Understanding Sars-COV-2 Mortality: IMPACT of Population and Mobility Metrics",
+    "journal": "Value in Health 23, S562, 2020",
+    "venue": "Value in Health 23, S562, 2020",
+    "year": 2020,
+    "url": "https://www.valueinhealthjournal.com/article/S1098-3015%2820%2933212-5/fulltext"
+  },
+  {
+    "title": "Risk Factors for COVID-19 Survival and Mortality",
+    "long_title": "USING THE APRIORI ALGORITHM TO IDENTIFY RISK FACTORS ASSOCIATED WITH SURVIVAL AND MORTALITY AMONG COVID-19 PATIENTS",
+    "journal": "VALUE IN HEALTH 23, S560-S561, 2020",
+    "venue": "VALUE IN HEALTH 23, S560-S561, 2020",
+    "year": 2020,
+    "url": "https://www.valueinhealthjournal.com/article/S1098-3015%2820%2933205-8/fulltext"
+  },
+  {
+    "title": "Seasonality of Respiratory Diseases vs SARS-CoV-2",
+    "long_title": "COMPARISON OF SEASONALITY OF COMMON VIRAL AND RESPIRATORY DISEASES VS EMERGENCE OF SARS-COV-2 INFECTION",
+    "journal": "VALUE IN HEALTH 23, S556-S556, 2020",
+    "venue": "VALUE IN HEALTH 23, S556-S556, 2020",
+    "year": 2020,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7728562/"
+  },
+  {
+    "title": "Seasonality of Respiratory Diseases vs SARS-CoV-2",
+    "long_title": "PIN71 Comparison of Seasonality of Common Viral and Respiratory Diseases VS Emergence of Sars-COV-2 Infection",
+    "journal": "Value in Health 23, S557, 2020",
+    "venue": "Value in Health 23, S557, 2020",
+    "year": 2020,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7728562/"
+  },
+  {
+    "title": "Early Identification of COVID-19 Patients",
+    "long_title": "IDENTIFICATION OF PATIENTS WITH COVID-19 INFECTION PRIOR TO THE NEW COVID-19 DIAGNOSTIC CODE-A PREMIER DATABASE ANALYSIS.",
+    "journal": "VALUE IN HEALTH 23, S562-S562, 2020",
+    "venue": "VALUE IN HEALTH 23, S562-S562, 2020",
+    "year": 2020,
+    "url": "https://www.valueinhealthjournal.com/article/S1098-3015%2820%2933214-9/abstract"
+  },
+  {
+    "title": "COVID-19 Inpatient Resource Utilization",
+    "long_title": "HEALTHCARE RESOURCE UTILIZATION AND COST IN PATIENTS WITH INPATIENT MORTALITY DUE TO COVID-19 INFECTION",
+    "journal": "VALUE IN HEALTH 23, S545-S545, 2020",
+    "venue": "VALUE IN HEALTH 23, S545-S545, 2020",
+    "year": 2020,
+    "url": "https://www.valueinhealthjournal.com/article/S1098-3015%2820%2933114-4/fulltext"
+  },
+  {
+    "title": "Population and Mobility Impact on SARS-CoV-2 Mortality",
+    "long_title": "UNDERSTANDING SARS-COV-2 MORTALITY: IMPACT OF POPULATION AND MOBILITY METRICS",
+    "journal": "VALUE IN HEALTH 23, S561-S562, 2020",
+    "venue": "VALUE IN HEALTH 23, S561-S562, 2020",
+    "year": 2020,
+    "url": "https://www.valueinhealthjournal.com/article/S1098-3015%2820%2933212-5/fulltext"
+  },
+  {
+    "title": "Predictors of Surgical Site Infection After Cesarean",
+    "long_title": "Incidence and predictors of surgical site infection following cesarean section: Retrospective analysis of electronic health records",
+    "journal": "PHARMACOEPIDEMIOLOGY AND DRUG SAFETY 29, 547-548, 2020",
+    "venue": "PHARMACOEPIDEMIOLOGY AND DRUG SAFETY 29, 547-548, 2020",
+    "year": 2020,
+    "url": "https://scholar.google.co.in/citations?view_op=view_citation&hl=en&oe=ASCII&user=X_vjctwAAAAJ&citation_for_view=X_vjctwAAAAJ:W7OEmFMy1HYC"
   }
 ]

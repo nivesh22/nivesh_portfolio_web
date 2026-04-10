@@ -9,7 +9,8 @@
     "typecheck": "node scripts/contentlayer-build.js && tsc --noEmit",
     "content": "node scripts/contentlayer-build.js",
     "fix:contentlayer": "node scripts/patch-clipanion-exit.js",
-    "postinstall": "node scripts/patch-clipanion-exit.js || exit 0"
+    "postinstall": "node scripts/patch-clipanion-exit.js || exit 0",
+    "update:publications": "node scripts/update-publications.js"
   },
   "dependencies": {
     "@vercel/analytics": "^1.5.0",
@@ -35,6 +36,7 @@
     "@types/react": "^18.2.64",
     "@types/react-dom": "^18.2.21",
     "autoprefixer": "^10.4.20",
+    "cheerio": "^1.2.0",
     "eslint": "^8.57.0",
     "eslint-config-next": "14.2.5",
     "postcss": "^8.4.41",
